@@ -1,0 +1,21 @@
+<!-- views/index.ejs -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Do You Need Sunscreen?</title>
+</head>
+<body>
+  <h1>UV Index in Flagstaff Today</h1>
+
+  <div class="index">
+    <% if (uv) { %>
+      <div class="uv" style="color: <%= textColor %>;">Current UV Index: <strong><%= uv %></strong></div>
+      <div class="advice"><%= advice %></div>
+    <% } else { %>
+      <p><%= advice %></p>
+    <% } %>
+  </div>
+</body>
+</html>
